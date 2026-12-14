@@ -19,11 +19,11 @@
   box.style.cssText = 'position:fixed;right:10px;top:50%;transform:translateY(-50%);' +
     'z-index:2147483647;font-family:system-ui,sans-serif;text-align:center;' +
     'background:rgba(20,26,32,.92);border-radius:16px;padding:10px 8px;' +
-    'box-shadow:0 6px 24px rgba(0,0,0,.35);color:#fff;user-select:none';
+    'box-shadow:0 6px 24px rgba(0,0,0,.35);color:#fff;user-select:none;opacity:.88;pointer-events:none';
   box.innerHTML =
     '<div style="font-size:10px;font-weight:700;letter-spacing:.4px;margin-bottom:6px">AUTO<br>ALLOW</div>' +
     '<button id="__autoAllowBtn" style="border:0;cursor:pointer;border-radius:999px;' +
-    'padding:7px 14px;font-size:13px;font-weight:800;color:#fff;background:#00a651">ON</button>' +
+    'padding:7px 14px;font-size:13px;font-weight:800;color:#fff;background:#00a651;pointer-events:auto">ON</button>' +
     '<div id="__autoAllowCount" style="font-size:10px;margin-top:6px;opacity:.85">0 click</div>';
   document.body.appendChild(box);
   var btn = box.querySelector('#__autoAllowBtn');
